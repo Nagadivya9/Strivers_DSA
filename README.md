@@ -49,4 +49,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0207-course-schedule](https://github.com/Nagadivya9/Strivers_DSA/tree/master/0207-course-schedule) |
+## Array
+|  |
+| ------- |
+| [0717-1-bit-and-2-bit-characters](https://github.com/Nagadivya9/Strivers_DSA/tree/master/0717-1-bit-and-2-bit-characters) |
 <!---LeetCode Topics End-->
