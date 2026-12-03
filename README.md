@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0002-add-two-numbers](https://github.com/Nagadivya9/Strivers_DSA/tree/master/0002-add-two-numbers) |
 | [0009-palindrome-number](https://github.com/Nagadivya9/Strivers_DSA/tree/master/0009-palindrome-number) |
 | [0412-fizz-buzz](https://github.com/Nagadivya9/Strivers_DSA/tree/master/0412-fizz-buzz) |
+| [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/Nagadivya9/Strivers_DSA/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 ## Recursion
 |  |
 | ------- |
@@ -61,6 +62,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/Nagadivya9/Strivers_DSA/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [2220-minimum-bit-flips-to-convert-number](https://github.com/Nagadivya9/Strivers_DSA/tree/master/2220-minimum-bit-flips-to-convert-number) |
 | [3226-number-of-bit-changes-to-make-two-integers-equal](https://github.com/Nagadivya9/Strivers_DSA/tree/master/3226-number-of-bit-changes-to-make-two-integers-equal) |
 ## Two Pointers
