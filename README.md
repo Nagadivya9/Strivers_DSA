@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0002-add-two-numbers](https://github.com/Nagadivya9/Strivers_DSA/tree/master/0002-add-two-numbers) |
 | [0009-palindrome-number](https://github.com/Nagadivya9/Strivers_DSA/tree/master/0009-palindrome-number) |
+| [0412-fizz-buzz](https://github.com/Nagadivya9/Strivers_DSA/tree/master/0412-fizz-buzz) |
 ## Recursion
 |  |
 | ------- |
@@ -22,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Nagadivya9/Strivers_DSA/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0412-fizz-buzz](https://github.com/Nagadivya9/Strivers_DSA/tree/master/0412-fizz-buzz) |
 | [0696-count-binary-substrings](https://github.com/Nagadivya9/Strivers_DSA/tree/master/0696-count-binary-substrings) |
 | [2315-count-asterisks](https://github.com/Nagadivya9/Strivers_DSA/tree/master/2315-count-asterisks) |
 ## Sliding Window
@@ -65,4 +67,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0696-count-binary-substrings](https://github.com/Nagadivya9/Strivers_DSA/tree/master/0696-count-binary-substrings) |
+## Simulation
+|  |
+| ------- |
+| [0412-fizz-buzz](https://github.com/Nagadivya9/Strivers_DSA/tree/master/0412-fizz-buzz) |
 <!---LeetCode Topics End-->
