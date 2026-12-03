@@ -1,42 +1,18 @@
 class Solution {
     public int countBinarySubstrings(String s) {
-        Stack<Integer> st0=new Stack<>();
-        Stack<Integer> st1=new Stack<>();
         int count=0;
-        
-        for(int i=0;i<s.length();i++)
+        int left=0, right=0;
+        int curr=0, prev=0;
+        while(right<s.length())
         {
-            char ch=s.charAt(i);
-            if(ch=='0')
+            while(right<s.length() && s.charAt(right)==s.charAt(left))
             {
-                st0.clear(); // reset st0 for this fresh group of 0s
-                while(i<s.length() && s.charAt(i)=='0')
-                {
-                    st0.push(0);
-                    if(!st1.isEmpty()) // match against previous group of 1s
-                    {
-                        st1.pop();
-                        count+=1;
-                    }
-                    i++;
-                }
-                i--;
+                right++;
             }
-            if(ch=='1')
-            {
-                st1.clear(); // reset st1 for this fresh group of 1s
-                while(i<s.length() && s.charAt(i)=='1')
-                {
-                    st1.push(1);
-                    if(!st0.isEmpty()) // match against previous group of 0s
-                    {
-                        st0.pop();
-                        count+=1;
-                    }
-                    i++;
-                }
-                i--;
-            }
+            curr=right-left;
+            count=count+Math.min(curr,prev);
+            prev=curr;
+            left=right;
         }
         return count;
     }
