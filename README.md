@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Nagadivya9/Strivers_DSA/tree/master/0003-longest-substring-without-repeating-characters) |
+| [2315-count-asterisks](https://github.com/Nagadivya9/Strivers_DSA/tree/master/2315-count-asterisks) |
 ## Sliding Window
 |  |
 | ------- |
