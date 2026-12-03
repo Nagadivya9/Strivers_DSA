@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0002-add-two-numbers](https://github.com/Nagadivya9/Strivers_DSA/tree/master/0002-add-two-numbers) |
 | [0009-palindrome-number](https://github.com/Nagadivya9/Strivers_DSA/tree/master/0009-palindrome-number) |
 | [0412-fizz-buzz](https://github.com/Nagadivya9/Strivers_DSA/tree/master/0412-fizz-buzz) |
+| [1295-find-numbers-with-even-number-of-digits](https://github.com/Nagadivya9/Strivers_DSA/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/Nagadivya9/Strivers_DSA/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 ## Recursion
 |  |
@@ -59,6 +60,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0717-1-bit-and-2-bit-characters](https://github.com/Nagadivya9/Strivers_DSA/tree/master/0717-1-bit-and-2-bit-characters) |
+| [1295-find-numbers-with-even-number-of-digits](https://github.com/Nagadivya9/Strivers_DSA/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1480-running-sum-of-1d-array](https://github.com/Nagadivya9/Strivers_DSA/tree/master/1480-running-sum-of-1d-array) |
 ## Bit Manipulation
 |  |
