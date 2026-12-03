@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Nagadivya9/Strivers_DSA/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0696-count-binary-substrings](https://github.com/Nagadivya9/Strivers_DSA/tree/master/0696-count-binary-substrings) |
 | [2315-count-asterisks](https://github.com/Nagadivya9/Strivers_DSA/tree/master/2315-count-asterisks) |
 ## Sliding Window
 |  |
@@ -59,4 +60,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [2220-minimum-bit-flips-to-convert-number](https://github.com/Nagadivya9/Strivers_DSA/tree/master/2220-minimum-bit-flips-to-convert-number) |
 | [3226-number-of-bit-changes-to-make-two-integers-equal](https://github.com/Nagadivya9/Strivers_DSA/tree/master/3226-number-of-bit-changes-to-make-two-integers-equal) |
+## Two Pointers
+|  |
+| ------- |
+| [0696-count-binary-substrings](https://github.com/Nagadivya9/Strivers_DSA/tree/master/0696-count-binary-substrings) |
 <!---LeetCode Topics End-->
