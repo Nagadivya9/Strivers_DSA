@@ -1,19 +1,22 @@
 class Solution {
     public int countBinarySubstrings(String s) {
         int count=0;
-        int left=0, right=0;
-        int curr=0, prev=0;
-        while(right<s.length())
+        int prev=0;
+        int curr=1;
+        
+        for(int i=1;i<s.length();i++)
         {
-            while(right<s.length() && s.charAt(right)==s.charAt(left))
+            if(s.charAt(i)==s.charAt(i-1))
             {
-                right++;
+                curr++;
             }
-            curr=right-left;
-            count=count+Math.min(curr,prev);
-            prev=curr;
-            left=right;
+            else
+            {
+                count+=Math.min(prev,curr);
+                prev=curr;
+                curr=1;
+            }
         }
-        return count;
+        return count+Math.min(prev,curr);
     }
 }
